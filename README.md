@@ -112,13 +112,14 @@ This prototype provides a solid foundation. Here are the logical next steps to m
 * **REST API / Message Queue:** Replace the `print()` output with a proper API endpoint (using **FastAPI** or **Flask**) or a message queue (like **Kafka** or **RabbitMQ**). This would allow other microservices (a notification service, an agent dashboard, etc.) to consume the alerts.
 
 * **RAG System:** Implement a full Retrieval-Augmented Generation (RAG) system.
-    * **Live Indexing:** Use Pathway to create a live vector index of customer support logs, CRM notes, and product manuals[cite: 33].
+    * **Live Indexing:** Use Pathway to create a live vector index of customer support logs, CRM notes, and product manuals.
     * **Grounded Answers:** When a trigger fires, the LLM can query this index to get *deep context* (e.g., "Has this customer called about fraud before?") before generating its message.
 
-* **Human-in-the-Loop (HITL):** For high-risk alerts (like "Risky Transfer"), route the generated message to a human agent's dashboard for approval before sending it to the customer[cite: 99].
+* **Human-in-the-Loop (HITL):** For high-risk alerts (like "Risky Transfer"), route the generated message to a human agent's dashboard for approval before sending it to the customer.
 
 * **Stateful Features:** Go beyond simple triggers by building stateful features, such as:
-    * **Windowed Aggregations:** Track a customer's 7-day spending velocity to spot anomalies[cite: 56].
-    * **Churn Risk Scoring:** Incrementally update a "churn risk" score based on streaming events (e.g., a stopped paycheck, a transfer to a competitor bank)[cite: 66].
+    * **Windowed Aggregations:** Track a customer's 7-day spending velocity to spot anomalies.
+    * **Churn Risk Scoring:** Incrementally update a "churn risk" score based on streaming events (e.g., a stopped paycheck, a transfer to a competitor bank).
+
 
 * **Asynchronous LLM Calls:** Move the LLM calls to an asynchronous task queue (using **kafka**, **RQ** etc) to prevent a slow API call from blocking the main data processing pipeline. This ensures the streaming part remains "real-time" even if the AI is slow.
