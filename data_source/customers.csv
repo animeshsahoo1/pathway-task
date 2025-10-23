@@ -1,0 +1,5 @@
+customer_id,full_name,kyc_status,join_date
+c1001,Alice Smith,VERIFIED,2023-01-15
+c1002,Bob Johnson,VERIFIED,2022-07-30
+c1003,Charlie Lee,PENDING,2024-10-21
+c1004,David Brown,VERIFIED,2021-03-10

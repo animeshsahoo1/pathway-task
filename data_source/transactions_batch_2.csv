@@ -1,0 +1,4 @@
+transaction_id,customer_id,amount,description,timestamp,status
+t5005,c1004,25000.00,Large Deposit,2025-10-22T11:00:00Z,APPROVED
+t5006,c1002,-25.00,Gas Station,2025-10-22T11:01:00Z,APPROVED
+t5007,c1001,-500.00,Risky Transfer,2025-10-22T11:02:00Z,APPROVED

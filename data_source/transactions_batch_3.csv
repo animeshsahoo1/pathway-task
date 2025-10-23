@@ -1,0 +1,6 @@
+transaction_id,customer_id,amount,description,timestamp,status
+t5008,c1002,-75.20,Online Shopping,2025-10-22T12:00:00Z,APPROVED
+t5009,c1001,-150.00,Utility Bill,2025-10-22T12:01:00Z,APPROVED
+t5010,c1003,2500.00,Paycheck,2025-10-22T12:05:00Z,APPROVED
+t5011,c1004,-45.10,Restaurant,2025-10-22T12:15:00Z,APPROVED
+t5012,c1002,-500.00,Risky Transfer,2025-10-22T12:30:00Z,DECLINED

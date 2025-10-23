@@ -1,0 +1,5 @@
+transaction_id,customer_id,amount,description,timestamp,status
+t5001,c1001,-85.50,Grocery Store,2025-10-22T10:00:00Z,APPROVED
+t5002,c1002,-1200.00,Rent Payment,2025-10-22T10:01:00Z,APPROVED
+t5003,c1003,-50.00,Coffee Shop,2025-10-22T10:02:00Z,DECLINED
+t5004,c1001,-300.00,ATM Withdrawal,2025-10-22T10:03:00Z,APPROVED
